@@ -10,11 +10,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794017133,
-        "narHash": "sha256-hmXZt13y2mMumqhTkJ7CPEtc7pCTsyJ6g7QEg6gATAQ=",
+        "lastModified": 1796449490,
+        "narHash": "sha256-6N0dQM791WZw3Hh/qPY2bS/D2ubQmzglWDmlSxLIY4w=",
         "owner": "pgattic",
         "repo": "blocksds-nix",
-        "rev": "6ce12d69221dc12b1f9ea00fcc2d00c68e1365d8",
+        "rev": "f2db6698f45e160e7fc46fdc04f07a8d7ee663d0",
         "type": "github"
       },
       "original": {
