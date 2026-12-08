@@ -1,7 +1,7 @@
 {
   "imageName": "skylyrac/blocksds",
-  "imageDigest": "sha256:953f7df6790532bd4fd17eb9b6863ef9edff2e6beed254f6528163f586f2655f",
-  "hash": "sha256-QhuzpoLf5KPnP73Emvflt5HhX+cLlsUn0aGHFWuVdxU=",
+  "imageDigest": "sha256:4beb24adee65fcf352df5c9740ddab752b675fca36868508f325645e6509adb2",
+  "hash": "sha256-xku0m0Fd75sDCavrNfAMxWpFNbb3P88z02xtHLXUb4Q=",
   "finalImageName": "skylyrac/blocksds",
   "finalImageTag": "slim-latest"
 }
